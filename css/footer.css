@@ -1,3 +1,50 @@
+.page {
+    width: 100%;
+    min-width: 1200px;
+    padding: 0 22px;
+    overflow: hidden;
+    background: #f3eadf;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 2.7fr 1fr;
+    gap: 30px;
+    margin-top: 16px;
+    align-items: start;
+}
+
+.quote {
+    height: 326px;
+    border: 1px solid #d6ccbe;
+    border-radius: 18px;
+    background-color: #f0e7dc;
+    background-image: url("../images/quote-leaves.jpg");
+    background-size: auto 100%;
+    background-position: right center;
+    background-repeat: no-repeat;
+    padding: 25px 38px;
+    margin-top: 5px;
+}
+
+.quote-mark {
+    color: #777b60;
+    font-size: 83px;
+    line-height: 0.9;
+    height: 78px;
+}
+
+.quote blockquote {
+    font-size: 24px;
+    line-height: 1.35;
+    font-style: italic;
+}
+
+.quote p {
+    font-size: 15px;
+    margin-top: 20px;
+}
+
 .footer {
     min-height: 104px;
     display: flex;
@@ -6,4 +53,52 @@
     padding: 0 10px;
     border-top: 1px solid #d8cfc2;
     margin-top: 3px;
+}
+
+.gift-button {
+    border: 1px solid #8e8879;
+    border-radius: 32px;
+    padding: 15px 27px;
+    font-size: 17px;
+    white-space: nowrap;
+}
+
+.gift-button span {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.footer-line {
+    height: 1px;
+    background: #aaa18f;
+    flex: 1;
+}
+
+.footer p {
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.socials {
+    display: flex;
+    gap: 14px;
+}
+
+.socials a {
+    width: 49px;
+    height: 49px;
+    border: 1px solid #aaa18f;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 47px;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+}
+
+.sparkles {
+    color: #85866b;
+    font-size: 34px;
+    white-space: nowrap;
 }
