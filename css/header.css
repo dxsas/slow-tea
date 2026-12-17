@@ -81,3 +81,44 @@ a {
 .navigation .active {
     border-bottom: 2px solid #333426;
 }
+
+.header-right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.search {
+    width: 225px;
+    height: 46px;
+    border: 1px solid #c9c0b3;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 12px;
+    color: #29291f;
+    font-size: 27px;
+}
+
+.search span {
+    font-size: 16px;
+    color: #8d867b;
+}
+
+.header-icon {
+    font-family: Arial, sans-serif;
+    font-size: 37px;
+}
+
+.user-icon {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    background: #535b3d;
+    color: #fff;
+    text-align: center;
+    line-height: 39px;
+    font-size: 20px;
+}
