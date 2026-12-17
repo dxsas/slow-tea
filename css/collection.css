@@ -33,3 +33,74 @@
     font-size: 17px;
     white-space: nowrap;
 }
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.tea-card {
+    height: 266px;
+    background: #f0e6da;
+    border: 1px solid #d6ccbe;
+    border-radius: 17px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tea-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(67, 59, 42, 0.12);
+}
+
+.card-image {
+    height: 178px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-image.green {
+    background-image: url("images/green-tea.jpg");
+}
+
+.card-image.black {
+    background-image: url("images/black-tea.jpg");
+}
+
+.card-image.herbal {
+    background-image: url("images/herbal-tea.jpg");
+}
+
+.card-image.fruit {
+    background-image: url("images/fruit-tea.jpg");
+}
+
+.favorite {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 42px;
+    height: 42px;
+    background: #fffdf8;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 42px;
+    font-family: Arial, sans-serif;
+    font-size: 29px;
+}
+
+.card-info {
+    padding: 14px 15px;
+}
+
+.card-info h3 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.card-info p {
+    font-size: 16px;
+    color: #5f5b50;
+    margin-top: 7px;
+}
